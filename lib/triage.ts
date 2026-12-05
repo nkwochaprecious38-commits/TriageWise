@@ -25,7 +25,7 @@ export type Rule = { id?: string; keyword: string; category?: string | null; pri
 
 const KW: Record<string, string[]> = {
   "Billing": ["invoice", "charge", "charged", "billing", "payment", "subscription", "card", "receipt", "price", "overcharged"],
-  "Technical issue": ["error", "bug", "crash", "broken", "not working", "doesn't work", "cannot load", "slow", "timeout", "500", "failed"],
+  "Technical issue": ["error", "bug", "crash", "broken", "not working", "doesn't work", "cannot load", "slow", "timeout", "500", "failed", "is down", "are down", "went down", "outage", "not loading", "unavailable", "unreachable", "can't load"],
   "Account access": ["password", "login", "log in", "sign in", "locked", "2fa", "reset", "cannot access", "can't access", "verification"],
   "Shipping & orders": ["order", "shipping", "delivery", "tracking", "package", "arrived", "delayed", "courier"],
   "Refund / return": ["refund", "return", "money back", "cancel", "exchange", "chargeback"],
