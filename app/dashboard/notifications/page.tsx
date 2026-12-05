@@ -1,0 +1,4 @@
+import { getContext } from "@/lib/db"; import { MarkRead } from "@/components/MarkRead";
+export const metadata = { title: "Notifications" };
+export default async function P() { const { sb, setup } = await getContext(); const { data } = setup ? { data: [] } : await sb.from("tw_notifications").select("*").order("created_at", { ascending: false }).limit(50);
+  return (<div className="max-w-3xl"><div className="mb-6 flex items-center justify-between"><h1 className="text-[32px]">Notifications</h1><MarkRead /></div><div className="space-y-3">{(data ?? []).length === 0 && <p className="card text-ink/60">Nothing yet.</p>}{(data ?? []).map((n) => <div key={n.id} className={`card !p-4 ${n.read ? "opacity-70" : "ring-2 ring-lime"}`}><b>{n.title}</b><p className="text-ink/70">{n.body}</p><p className="mt-1 text-[12px] text-ink/50">{new Date(n.created_at).toLocaleString()}</p></div>)}</div></div>); }

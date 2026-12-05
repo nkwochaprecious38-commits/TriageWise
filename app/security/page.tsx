@@ -1,0 +1,5 @@
+import { Shell, PageHero, CtaBand } from "@/components/Shell";
+export const metadata = { title: "Security & compliance" };
+const items = [["Tenant isolation", "Row Level Security keeps every workspace's tickets private to its owner."], ["Encrypted in transit and at rest", "All traffic uses TLS; data is stored encrypted by the database provider."], ["Server-side secrets", "AI keys and service credentials never reach the browser."], ["Human in the loop", "Low-confidence results are routed to people rather than answered automatically."], ["Audit trail", "Every automated classification is stored with its confidence and engine."], ["Data control", "Delete your tickets and account at any time from settings."]];
+export default function P() { return (<Shell><PageHero eyebrow="Security & compliance" title="Keep your customers' data safe" sub="Security is designed in, not bolted on." />
+  <section className="py-20"><div className="wrap grid gap-6 md:grid-cols-2 lg:grid-cols-3">{items.map(([t, d]) => <div key={t} className="card"><h3 className="text-xl">{t}</h3><p className="mt-2 text-ink/70">{d}</p></div>)}</div></section><CtaBand /></Shell>); }
