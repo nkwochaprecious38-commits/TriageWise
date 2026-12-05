@@ -35,3 +35,4 @@ Selar checkout is opened from Billing. A redirect never activates a plan: the us
 - Gemini path is untested (no key supplied). Selar payments untested end to end.
 - Password-reset email needs a real, deliverable address and Supabase email settings.
 - `supabase/schema.sql` has not yet been executed against the project (no DB credentials available to the build).
+
